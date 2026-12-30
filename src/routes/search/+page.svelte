@@ -23,9 +23,7 @@
 	{/await}
 </main>
 
-<style lang="scss">
-	@use '@picocss/pico/scss/colors' as *;
-
+<style>
 	main > ul {
 		list-style: none;
 	}
