@@ -205,15 +205,13 @@
 	</section>
 </main>
 
-<style lang="scss">
-	details {
-		p {
-			margin-left: 2em;
-		}
+<style>
+	details p {
+		margin-left: 2em;
+	}
 
-		details {
-			margin-left: 1em;
-		}
+	details details {
+		margin-left: 1em;
 	}
 
 	section {
